@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Li Yi — Thermal Engineering &amp; Interfacial Materials</title>
+  <meta name="description" content="Li Yi — M.Eng. student in Mechanical Engineering at The University of Tokyo. Ice-interface de-icing, acoustic-structure coupling, and molecular simulations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Luminous multi-mineral dark atmosphere (no SaaS grids, no flat monochrome) -->
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Minimal Editorial Top Rail -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="wordmark">
+        <span class="wordmark-name" id="brand-name">Li Yi</span>
+        <span class="wordmark-place">Tokyo</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#research" data-i18n="nav.research">Research</a>
+        <a href="#background" data-i18n="nav.background">Background</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="controls">
+        <div class="lang-rail" role="group" aria-label="Language">
+          <button class="lang-item active" data-lang="en">EN</button>
+          <span class="slash">/</span>
+          <button class="lang-item" data-lang="zh">中</button>
+          <span class="slash">/</span>
+          <button class="lang-item" data-lang="ja">日</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Asymmetric Opening Spread -->
+    <section class="opening wrap">
+      <div class="opening-copy">
+        <p class="kicker" data-i18n="hero.kicker">The University of Tokyo · Mechanical Engineering (M.Eng.)</p>
+        <h1 class="display-title" id="hero-headline"></h1>
+        <p class="lead" data-i18n="hero.intro"></p>
+
+        <div class="inline-links">
+          <a href="#" id="link-email-top" class="editorial-link accent-vermilion">amita.kawayi@gmail.com</a>
+          <a href="#" id="link-github-top" class="editorial-link accent-cobalt" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="#" id="link-cv-top" class="editorial-link accent-sage" target="_blank" rel="noopener">Curriculum Vitae ↗</a>
+        </div>
+      </div>
+
+      <!-- Unframed Scientific Figure 1: Interactive LIT Acoustic-Wave Interface -->
+      <figure class="science-figure">
+        <div class="figure-stage">
+          <canvas id="lit-canvas"></canvas>
+        </div>
+        <div class="figure-toolbar">
+          <div class="mode-switch" role="group" aria-label="Coating architecture">
+            <button class="mode-btn active" data-mode="ridge" data-i18n="hero.modeRidge">Rigid Ridge + Ultra-thin LIT</button>
+            <button class="mode-btn" data-mode="flat" data-i18n="hero.modeFlat">Flat Thick Soft Coating</button>
+          </div>
+          <button class="pulse-btn" id="btn-pulse" data-i18n="hero.pulseBtn">Send Pulse</button>
+        </div>
+        <figcaption class="figure-caption">
+          <span data-i18n="hero.figCaption"></span>
+          <span class="figure-metric" id="fig-metric"></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Chapter 01: Research (Open Editorial Dossiers + Native COMSOL Plot) -->
+    <section id="research" class="chapter wrap">
+      <div class="chapter-header">
+        <span class="chapter-num" data-i18n="sections.researchLabel">01 — Research</span>
+        <div class="chapter-head-main">
+          <h2 class="chapter-title" data-i18n="sections.researchTitle">Selected Research</h2>
+          <p class="chapter-note" data-i18n="sections.researchNote"></p>
+        </div>
+      </div>
+
+      <div class="dossier-list" id="research-list"></div>
+    </section>
+
+    <!-- Chapter 02: Education & Toolkit -->
+    <section id="background" class="chapter wrap">
+      <div class="chapter-header">
+        <span class="chapter-num" data-i18n="sections.backgroundLabel">02 — Background</span>
+        <div class="chapter-head-main">
+          <h2 class="chapter-title" data-i18n="sections.backgroundTitle">Education &amp; Practice</h2>
+        </div>
+      </div>
+
+      <div class="ledger-grid">
+        <div class="ledger-col">
+          <h3 class="sub-heading" data-i18n="sections.eduHeading">Academic Path</h3>
+          <ol class="edu-list" id="edu-list"></ol>
+        </div>
+
+        <div class="ledger-col">
+          <h3 class="sub-heading" data-i18n="sections.skillsHeading">Tools, Experiments &amp; Languages</h3>
+          <dl class="skill-dl" id="skill-list"></dl>
+          <p class="honest-note" data-i18n="sections.honestNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Correspondence -->
+    <section id="contact" class="chapter closing wrap">
+      <div class="chapter-header">
+        <span class="chapter-num" data-i18n="sections.contactLabel">03 — Correspondence</span>
+        <div class="chapter-head-main">
+          <h2 class="closing-title" data-i18n="sections.contactTitle">Say hello.</h2>
+          <p class="closing-body" data-i18n="sections.contactBody"></p>
+          <div class="inline-links closing-links">
+            <a href="#" id="link-email-bottom" class="editorial-link accent-vermilion">amita.kawayi@gmail.com</a>
+            <a href="#" id="link-github-bottom" class="editorial-link accent-cobalt" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="#" id="link-linkedin-bottom" class="editorial-link accent-sage" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="#" id="link-scholar-bottom" class="editorial-link accent-ochre" target="_blank" rel="noopener">Google Scholar ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon wrap">
+    <div class="colophon-left">
+      <span id="footer-copy">© 2026 Li Yi</span>
+      <span class="dot-sep">·</span>
+      <span id="tokyo-clock">Tokyo --:-- JST</span>
+    </div>
+    <span class="colophon-right" data-i18n="footer.built">Warm ink editorial · Crafted with AI assistance</span>
+  </footer>
+
+  <script src="./site-config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
